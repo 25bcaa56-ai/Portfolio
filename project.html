@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Projects</title>
+
+<style>
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* Body */
+body {
+    background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+    color: #ffffff;
+}
+
+/* Section */
+#work {
+    padding: 80px 10%;
+}
+
+/* Heading */
+#work h2 {
+    text-align: center;
+    font-size: 38px;
+    margin-bottom: 60px;
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+
+/* Grid Layout */
+.projects-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+}
+
+/* Project Card */
+.project {
+    background: #1e293b;
+    border-radius: 15px;
+    overflow: hidden;
+    transition: 0.4s ease;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.3);
+}
+
+.project:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 40px rgba(0,0,0,0.5);
+}
+
+/* Project Image */
+.project img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+
+/* Content */
+.project-content {
+    padding: 20px;
+}
+
+.project-content h3 {
+    margin-bottom: 10px;
+    font-size: 20px;
+}
+
+.project-content p {
+    font-size: 14px;
+    margin-bottom: 15px;
+    color: #cbd5e1;
+}
+
+/* Tech Stack */
+.tech {
+    font-size: 13px;
+    margin-bottom: 15px;
+    color: #5c7cfa;
+}
+
+/* Buttons */
+.buttons {
+    display: flex;
+    gap: 10px;
+}
+
+.buttons a {
+    text-decoration: none;
+    padding: 8px 14px;
+    border-radius: 6px;
+    font-size: 13px;
+    transition: 0.3s;
+}
+
+.live {
+    background: #5c7cfa;
+    color: white;
+}
+
+.github {
+    border: 1px solid #5c7cfa;
+    color: #5c7cfa;
+}
+
+.buttons a:hover {
+    opacity: 0.8;
+}
+</style>
+</head>
+
+<body>
+
+<section id="work">
+    <h2>My Projects</h2>
+
+    <div class="projects-container">
+
+        <div class="project">
+            <img src="img002.png" alt="Project Image">
+            <div class="project-content">
+                <h3>Portfolio Website</h3>
+                <p>Personal responsive portfolio built using HTML, CSS and modern UI design principles.</p>
+                <div class="tech">HTML • CSS • Responsive Design</div>
+                <div class="buttons">
+                    <a href="#" class="live">Live</a>
+                    <a href="#" class="github">GitHub</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="project">
+            <img src="https://via.placeholder.com/400x200" alt="Project Image">
+            <div class="project-content">
+                <h3>Contact Form Backend</h3>
+                <p>Full-stack contact form with Node.js backend and form validation.</p>
+                <div class="tech">HTML • CSS • Node.js • Express</div>
+                <div class="buttons">
+                    <a href="#" class="live">Live</a>
+                    <a href="#" class="github">GitHub</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="project">
+            <img src="https://via.placeholder.com/400x200" alt="Project Image">
+            <div class="project-content">
+                <h3>College Project</h3>
+                <p>Dynamic web application created for academic submission with database integration.</p>
+                <div class="tech">HTML • CSS • JavaScript • MongoDB</div>
+                <div class="buttons">
+                    <a href="#" class="live">Live</a>
+                    <a href="#" class="github">GitHub</a>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+</body>
+</html>
